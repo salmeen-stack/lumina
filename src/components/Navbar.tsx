@@ -51,10 +51,14 @@ export default function Navbar() {
               <motion.div
                 whileHover={{ scale: 1.05 }}
                 transition={{ duration: 0.3 }}
+                className="relative w-20 h-20"
               >
-                <span className={`text-2xl font-bold tracking-tight ${useDarkText ? "text-[#1F2933]" : "text-white"}`} style={{ fontFamily: 'Playfair Display, Georgia, serif' }}>
-                  LUMINA
-                </span>
+                <Image
+                  src="/lumina logo.png"
+                  alt="Lumina"
+                  fill
+                  className="object-contain"
+                />
               </motion.div>
             </Link>
 

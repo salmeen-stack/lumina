@@ -69,10 +69,10 @@ export default function AboutPage() {
                   Lumina was born from a simple belief: everyone deserves access to thoughtfully selected skincare that truly works. Our journey began with a passion for helping people achieve healthy, radiant skin through products they can trust.
                 </p>
                 <p>
-                  We noticed that many people struggled to find the right skincare products amidst overwhelming choices and confusing marketing. That's why we created Lumina – a curated collection of skincare products selected with care, expertise, and a deep understanding of what different skin types truly need.
+                  We noticed that many people struggled to find the right skincare products amidst overwhelming choices and confusing marketing. That&apos;s why we created Lumina – a curated collection of skincare products selected with care, expertise, and a deep understanding of what different skin types truly need.
                 </p>
                 <p>
-                  Today, Lumina is more than just a skincare shop. We're a community of skincare enthusiasts, educators, and believers in the power of a good skincare routine. Every product in our collection has been carefully chosen to meet our high standards for quality, efficacy, and safety.
+                  Today, Lumina is more than just a skincare shop. We&apos;re a community of skincare enthusiasts, educators, and believers in the power of a good skincare routine. Every product in our collection has been carefully chosen to meet our high standards for quality, efficacy, and safety.
                 </p>
               </div>
             </div>
@@ -142,7 +142,7 @@ export default function AboutPage() {
                 Expert Guidance
               </h3>
               <p className="text-white/70 text-lg leading-relaxed mb-6">
-                Our team is passionate about skincare and dedicated to helping you find the perfect products for your unique needs. We're always here to answer questions, provide recommendations, and share our expertise.
+                Our team is passionate about skincare and dedicated to helping you find the perfect products for your unique needs. We&apos;re always here to answer questions, provide recommendations, and share our expertise.
               </p>
               <Link
                 href="/contact"
@@ -160,7 +160,7 @@ export default function AboutPage() {
                 Quality Assurance
               </h3>
               <p className="text-white/70 text-lg leading-relaxed mb-6">
-                Every product in our collection meets our rigorous standards for quality, safety, and efficacy. We continuously research and evaluate new products to ensure we're offering the best skincare solutions available.
+                Every product in our collection meets our rigorous standards for quality, safety, and efficacy. We continuously research and evaluate new products to ensure we&apos;re offering the best skincare solutions available.
               </p>
               <Link
                 href="/products"

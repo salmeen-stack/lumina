@@ -45,7 +45,7 @@ export default function ContactPage() {
               Get in Touch
             </h1>
             <p className="text-xl text-[#374151] max-w-2xl">
-              We'd love to hear from you. Whether you have questions about products, need skincare advice, or just want to say hello.
+              We&apos;d love to hear from you. Whether you have questions about products, need skincare advice, or just want to say hello.
             </p>
           </motion.div>
         </div>
